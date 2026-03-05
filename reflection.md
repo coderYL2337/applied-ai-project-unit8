@@ -14,7 +14,7 @@ Answer each question in 3 to 5 sentences. Be specific and honest about what actu
   --when start a new game after an old game is over, there is no hint. Hint stays as when the old game is over. When a new game starts, user should be able to see hint after each submission. 
   --History in developer debugger lags one element behind submission. For example, after first submission, history still shows [], after second submission, history shows[0:value]. At the end of the game or when user stops playing, history does not record the last submission. History should record each submission and all submission.
   --History does not record every submission. History only records submission of even numbers. For example, when secret is 61, and user submits every number starting from 20 to 34, history only records even numbers of 20, 22,..History should record all submission.
-  --When user enters input that is not a number, although history records the input, when attempts already exceeds 8, games keeps going. Attempts should increase by one after each submission, and game should end when attampts exceed 8. 
+  --When user enters input that is not a number, although history records the input, when attempts already exceeds 8, games keeps going. Attempts should increase by one after each submission, and game should end when attempts exceed 8. 
 
 
 ---
